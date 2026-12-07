@@ -39,3 +39,5 @@ The project explores how image transformations, convolution filters, and feature
 
 ## Author
 Mohammed Eshan Arafat
+
+**Project Status:** Completed ✅
